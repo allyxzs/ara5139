@@ -1,0 +1,33 @@
+{
+ "n": 5139,
+ "name": "Game Soundtracks Curator",
+ "function": "game soundtracks curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#bdb2ff",
+ "layout": "track",
+ "port": 51390,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (soundtrack tracks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M46 88 V34 l40-10 v52\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"88\" r=\"12\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\"/><circle cx=\"74\" cy=\"76\" r=\"12\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\"/><path d=\"M46 52 l40-10\" stroke=\"#bdb2ff\" stroke-width=\"5\"/></svg>"
+}
